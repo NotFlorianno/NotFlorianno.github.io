@@ -1,0 +1,450 @@
+/* --- Importação da Fonte (Poppins) --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+/* --- Reset Básico & Nova Paleta de Cores --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Paleta (Definida pelo Analista) */
+    --cor-preto: #07070D;
+    --cor-cinza-chumbo: #515659;
+    --cor-prata: #D0D8D9;
+    --cor-cobre-claro: #A6775B;
+    --cor-cobre-escuro: #8C4830;
+    
+    /* Cores de Base */
+    --cor-branco: #FFFFFF;
+    --cor-texto-escuro: #333333;
+}
+
+html {
+    scroll-behavior: smooth; 
+    scroll-padding-top: 70px; /* Altura do header */
+}
+
+body {
+    font-family: 'Poppins', -apple-system, sans-serif;
+    background-color: var(--cor-branco); /* Fundo principal claro (VW) */
+    color: var(--cor-texto-escuro); /* Texto padrão escuro */
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+/* --- Cabeçalho & Navegação --- */
+header {
+    background-color: var(--cor-preto); 
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--cor-cinza-chumbo);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--cor-prata);
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--cor-cobre-claro);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 1.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--cor-prata);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--cor-cobre-claro); 
+}
+
+/* --- Botões (Estilo VW) --- */
+.btn {
+    padding: 0.85rem 2rem;
+    border-radius: 50px; /* Arredondado (VW) */
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+/* Botão Claro (Hero) */
+.btn-primario-claro {
+    background-color: var(--cor-prata);
+    color: var(--cor-preto);
+    border: 1px solid var(--cor-prata);
+}
+.btn-primario-claro:hover {
+    background-color: transparent;
+    color: var(--cor-prata);
+}
+
+/* Botão Escuro (Formulário) */
+.btn-primario-escuro {
+    background-color: var(--cor-cobre-claro);
+    color: var(--cor-preto);
+    border: 1px solid var(--cor-cobre-claro);
+}
+.btn-primario-escuro:hover {
+    background-color: var(--cor-cobre-escuro);
+    border-color: var(--cor-cobre-escuro);
+    color: var(--cor-branco);
+}
+
+/* --- Seção Hero (Estilo VW Escuro) --- */
+#hero {
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(7, 7, 13, 0.8), rgba(7, 7, 13, 0.9)), 
+                      url('/static.png'); /* Usando seu static.png como fundo */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: var(--cor-prata);
+    
+    display: flex;
+    align-items: center; 
+}
+
+#hero h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    max-width: 700px;
+}
+
+#hero p {
+    font-size: 1.2rem;
+    color: var(--cor-prata);
+    margin-bottom: 2.5rem;
+    max-width: 600px;
+}
+
+/* --- Seções Claras (Estilo VW) --- */
+/*
+ * ANALISTA: CORREÇÃO DEFINITIVA
+ * Removido o padding 'vh' que estava quebrando o layout.
+ * min-height: 100vh -> Garante que a seção ocupe a tela.
+ * display: flex e justify-content: center -> Centraliza o conteúdo.
+*/
+.secao-clara {
+    padding-top: 5rem; /* Um padding pequeno para o conteúdo não colar no header */
+    padding-bottom: 5rem; /* Um padding pequeno para o conteúdo não colar no footer da seção */
+    background-color: var(--cor-branco); 
+    color: var(--cor-preto);
+    
+    /* Regras de centralização */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/*
+ * ANALISTA: SEPARAÇÃO DE COR
+ * Seções alternam as cores de fundo (Branco e Prata)
+*/
+#habilidades {
+     background-color: var(--cor-prata); /* Fundo Prata */
+}
+
+.titulo-secao-clara {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--cor-preto);
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.subtitulo-secao-clara {
+    font-size: 1.1rem;
+    color: var(--cor-cinza-chumbo);
+    text-align: center;
+    margin-bottom: 3rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#sobre p {
+    text-align: center;
+}
+
+/* --- Seção Habilidades --- */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); 
+    gap: 1.5rem;
+}
+
+.skill-card {
+    background-color: var(--cor-branco); /* Cards brancos no fundo prata */
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center; 
+    font-weight: 500;
+    border: 1px solid #E0E0E0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* --- Seção Contato (Formulário) --- */
+.form-contato {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: var(--cor-branco); /* Fundo branco para o form */
+    padding: 2.5rem;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.form-grupo {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-grupo-full {
+    grid-column: 1 / -1; 
+    display: flex;
+    flex-direction: column;
+}
+
+.form-grupo label,
+.form-grupo-full label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--cor-preto);
+    margin-bottom: 0.5rem;
+}
+
+.form-grupo input,
+.form-grupo-full textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: 5px;
+    border: 1px solid var(--cor-cinza-chumbo);
+    background-color: var(--cor-branco);
+    color: var(--cor-texto-escuro);
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+    transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.form-grupo input:focus,
+.form-grupo-full textarea:focus {
+    outline: none;
+    border-color: var(--cor-cobre-claro);
+    box-shadow: 0 0 5px rgba(166, 119, 91, 0.5);
+}
+
+.form-grupo-full textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-submit {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+/* Estilo para campos inválidos (JS) */
+.campo-invalido {
+    border-color: var(--cor-cobre-escuro) !important; 
+    box-shadow: 0 0 5px rgba(140, 72, 48, 0.5); 
+}
+
+
+/* --- Rodapé --- */
+footer {
+    text-align: center;
+    padding: 2rem 0;
+    position: relative; 
+    z-index: 2;
+    background-color: var(--cor-preto); 
+    color: var(--cor-prata);
+    border-top: 1px solid var(--cor-cinza-chumbo); 
+}
+
+/* --- Notificação "Balão" (Toast) (JS) --- */
+#toast-notificacao {
+    position: fixed;
+    bottom: 20px; /* Posição (VW) */
+    left: 50%;
+    transform: translateX(-50%) translateY(100px); 
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    font-weight: 500;
+    z-index: 1001;
+    opacity: 0;
+    transition: all 0.3s ease-out;
+    box-shadow: 0 5px 15px rgba(0,0,0, 0.2);
+}
+
+#toast-notificacao.toast-visivel {
+    transform: translateX(-50%) translateY(0); 
+    opacity: 1;
+}
+
+#toast-notificacao.toast-escondido {
+    transform: translateX(-50%) translateY(100px); 
+    opacity: 0;
+}
+
+#toast-notificacao { /* Sucesso */
+    background-color: var(--cor-cobre-claro);
+    color: var(--cor-preto);
+}
+
+#toast-notificacao.toast-erro { /* Erro */
+    background-color: var(--cor-cobre-escuro);
+    color: var(--cor-branco);
+}
+
+
+/* --- Menu Hambúrguer (JS) --- */
+.menu-hamburguer {
+    display: none; 
+    flex-direction: column;
+    justify-content: space-around;
+    width: 28px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.menu-hamburguer span {
+    width: 100%;
+    height: 3px;
+    background-color: var(--cor-prata);
+    border-radius: 2px;
+    transition: all 0.3s ease-in-out;
+}
+
+.menu-hamburguer.ativo span:nth-child(1) {
+    transform: translateY(10px) rotate(45deg);
+}
+.menu-hamburguer.ativo span:nth-child(2) {
+    opacity: 0;
+}
+.menu-hamburguer.ativo span:nth-child(3) {
+    transform: translateY(-10px) rotate(-45deg);
+}
+
+/* --- Responsividade (Mobile) --- */
+@media (max-width: 768px) {
+    
+    .menu-hamburguer {
+        display: flex; /* Mostra o ícone no mobile */
+    }
+    
+    .nav-links {
+        display: none; 
+        position: absolute;
+        top: 69px; 
+        left: 0;
+        width: 100%;
+        background-color: var(--cor-preto);
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .nav-links.ativo {
+        display: flex; 
+    }
+
+    .nav-links li {
+        margin: 0;
+    }
+    
+    .nav-links a {
+        padding: 1rem;
+        display: block;
+        border-bottom: 1px solid var(--cor-cinza-chumbo);
+    }
+    
+    #hero {
+        text-align: center;
+        justify-content: center;
+    }
+
+    #hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr; /* Uma coluna no mobile */
+    }
+    
+    #sobre p {
+        text-align: left;
+    }
+
+    .titulo-secao-clara, .subtitulo-secao-clara {
+        text-align: left;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr; /* Uma coluna no mobile */
+    }
+
+    .form-contato {
+        padding: 1.5rem;
+    }
+
+    /* * ANALISTA: CORREÇÃO NO MOBILE
+     * Desliga o 'vh' no mobile e volta ao 'rem'
+    */
+    .secao-clara {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+        min-height: auto; /* Desliga o min-height */
+        display: block; /* Desliga o flex */
+    }
+}

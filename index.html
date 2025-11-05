@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinicius Floriano - Desenvolvedor Web & Segurança</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <a href="#hero" class="logo">Vinicius Floriano // DevSec</a>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="menu-hamburguer">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Desenvolvedor Web Full Stack & Especialista em Segurança</h1>
+                    <p>Construindo interfaces modernas, funcionais e seguras, com foco em desempenho e proteção contra vulnerabilidades.</p>
+                    <a href="#sobre" class="btn btn-primario-claro">Conheça o meu trabalho</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="secao-clara">
+            <div class="container">
+                <h2 class="titulo-secao-clara">Sobre mim</h2>
+                <p class="subtitulo-secao-clara">
+                    Sou formado em Segurança da Informação e atuo com desenvolvimento Front-End. Tenho experiência em Back-End, o que me ajuda a integrar bem as duas partes dos projetos.
+                </p>
+                <p class="subtitulo-secao-clara">
+                    Com 3 anos de experiência em TI, tenho conhecimento prático com <strong>bug bounty</strong>, identificando e corrigindo vulnerabilidades em aplicações. Busco projetos com foco em qualidade, segurança e bom desempenho.
+                </p>
+            </div>
+        </section>
+
+        <section id="habilidades" class="secao-clara">
+            <div class="container">
+                <h2 class="titulo-secao-clara">Habilidades Técnicas</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">HTML5</div>
+                    <div class="skill-card">CSS3</div>
+                    <div class="skill-card">Javascript</div>
+                    <div class="skill-card">React</div>
+                    <div class="skill-card">NodeJS</div>
+                    <div class="skill-card">API Dev</div>
+                    <div class="skill-card">Cybersecurity</div>
+                    <div class="skill-card">Python</div>
+                    <div class="skill-card">Linux</div>
+                    <div class="skill-card">Git Hub</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="secao-clara">
+            <div class="container">
+                <h2 class="titulo-secao-clara">Vamos conversar?</h2>
+                <p class="subtitulo-secao-clara">Estou disponível para novos projetos e desafios. Envie-me uma mensagem!</p>
+                
+                <form class="form-contato" id="form-contato">
+                    <div class="form-grid">
+                        <div class="form-grupo">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+                        <div class="form-grupo">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-grupo">
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone" required>
+                        </div>
+                        <div class="form-grupo-full">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                        </div>
+                    </div>
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-primario-escuro">Enviar Mensagem</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <div id="toast-notificacao" class="toast-escondido"></div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 - Vinicius da Silva Floriano. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
